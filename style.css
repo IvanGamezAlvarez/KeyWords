@@ -1,0 +1,154 @@
+:root {
+  --main-color: #ddb892;
+  --second-color: #ede0d4;
+  --third-color: #9c6644;
+  --main-buttons: #7f5539;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+  background-color: var(--main-color);
+  border: 5px white solid;
+  width: 24rem;
+  max-height: 32rem;
+
+  /* border-radius: 10px;
+  border: white 2px solid; */
+  margin: 0;
+}
+h1 {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  text-align: center;
+  margin: 0.5rem;
+  font-size: 2rem;
+  color: white;
+}
+h2 {
+  margin: 5px;
+  text-align: center;
+}
+h3 {
+  font-weight: 700;
+}
+.adding-area {
+  display: flex;
+  inset: 1rem;
+  justify-content: center;
+  margin: 1rem 0;
+  gap: 0 5px;
+  border-radius: 10px;
+}
+.input-key {
+  height: 1.5rem;
+  width: 60%;
+  text-align: center;
+  border: none;
+}
+.input-key:focus {
+}
+.add-button {
+  border: none;
+  background: white;
+  font-weight: 600;
+  border-radius: 5px;
+  width: 4rem;
+}
+.add-button:hover {
+  background-color: #ede0d4;
+}
+.language-button {
+  font-size: medium;
+  color: white;
+  font-weight: 700;
+  margin: auto;
+  display: block;
+  background-color: var(--main-buttons);
+  border: none;
+  border-radius: 5px;
+  padding: 7px;
+  width: 60%;
+  margin-bottom: 1rem;
+}
+.language-button:hover {
+  background-color: #6d4933;
+}
+
+.list-keys {
+  text-align: center;
+  margin: auto;
+  width: 90%;
+  height: 100%;
+  background: #fefae0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.list-keys section {
+  width: 100%;
+}
+.list-keys section div {
+  margin: auto;
+  text-align: center;
+  width: 90%;
+  height: 14rem;
+}
+.list-keys section:nth-child(even) {
+  background-color: var(--third-color);
+  border-radius: 10px;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+}
+.list-keys section div p {
+  text-transform: capitalize;
+  font-size: large;
+  margin: 0;
+  height: 25%;
+  max-height: 25%;
+}
+.pages-nav {
+  color: white;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+}
+.pages-nav button {
+  border: none;
+  background: none;
+  margin: auto;
+}
+.pages-nav button img {
+  margin: auto;
+}
+.pages-nav p {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.remove-button {
+  position: absolute;
+  text-align: center;
+  transform: translateY(-1rem);
+  left: 21rem;
+  margin-bottom: 1rem;
+
+  background-color: rgb(173, 60, 60);
+  border-radius: 100%;
+  border: none;
+  color: white;
+  margin: auto;
+}
+.result-word {
+  color: white;
+}
+.to {
+  color: white;
+}
+
+.arrow-button:hover {
+  scale: 1.1;
+}

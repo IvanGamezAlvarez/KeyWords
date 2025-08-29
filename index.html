@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Key Words</title>
+  </head>
+  <body>
+    <header>
+      <h1>Key Words</h1>
+      <h2>Start learning new words!</h2>
+    </header>
+    <main>
+      <div class="adding-area">
+        <input
+          placeholder="Write a word or a sentence!"
+          class="input-key"
+          id="input-key"
+          type="text"
+        />
+        <button class="add-button" id="add-button">add</button>
+      </div>
+      <button class="language-button" id="language-button">
+        English to Spanish
+      </button>
+      <div class="list-keys">
+        <section>
+          <h3>From:</h3>
+          <div class="key-word" id="key-word"></div>
+        </section>
+        <section>
+          <h3 class="to">To:</h3>
+          <div class="result-word" id="result-word"></div>
+        </section>
+      </div>
+      <div class="pages-nav">
+        <button class="arrow-button" id="left-button">
+          <img src="svgs/arrow-left.svg" alt="" />
+        </button>
+        <p id="page-value">1 / 1</p>
+        <button class="arrow-button" id="right-button">
+          <img src="svgs/arrow-right.svg" alt="" />
+        </button>
+      </div>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
